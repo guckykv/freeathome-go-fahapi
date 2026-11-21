@@ -51,6 +51,7 @@ type Channel struct {
 	DisplayName *string              `json:"displayName,omitempty"`
 	Type        *string              `json:"type,omitempty"`
 	FunctionID  *string              `json:"functionID,omitempty"` // FunctionIdType
+	FunctionId	int					 `json:"functionId,omitempty"`
 	Inputs      map[string]*InOutPut `json:"inputs,omitempty"`
 	Outputs     map[string]*InOutPut `json:"outputs,omitempty"`
 	Floor       *string              `json:"floor,omitempty"`
