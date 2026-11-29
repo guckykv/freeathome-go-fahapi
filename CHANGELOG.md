@@ -2,6 +2,7 @@
 
 ## Fixed
 
+* Firmware 3.6.2 adds a numeric `functionId` to a channel, next to `functionID`.
 * Window/door sensors were never hydrated on current SysAP firmware: it reports their
   `functionID` as `F`, the library only matched `f`. Function IDs are now compared
   case-insensitively (the SysAP even mixes `1a` and `5A` in one configuration).
